@@ -1,0 +1,23 @@
+import time 
+import sys
+
+print("\nSong playing : Main Rang Sharbaton Ka.\n")
+
+lyrics = [
+    "Chahoge tum jaisa",  
+    "Ho jaaunga waisa...",
+    "Chaaho toh waada",
+    "Ya le lo..."
+]
+
+timings = [0.5,1.0,1.5,2.0]
+
+typing_speed=0.2
+
+for line,delay in zip(lyrics,timings):
+    for char in line:
+        sys.stdout.write(char)
+        sys.stdout.flush()
+        time.sleep(typing_speed)
+    print()
+    time.sleep
