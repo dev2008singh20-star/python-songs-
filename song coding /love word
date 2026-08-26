@@ -1,0 +1,7 @@
+#ui .love_word {
+    coler: #ea80b0;
+    transform: translateY(-100%) rotateZ(-30beg);
+    text-shadow: 0 0 10px #fff;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
