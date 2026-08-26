@@ -1,0 +1,5 @@
+def preorder(n):
+    if not n: return 
+    visit(n)
+    preorder(n.left)
+    preoder(n.right)
